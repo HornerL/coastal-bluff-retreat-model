@@ -275,7 +275,7 @@ for j in range(len(DFMids)): #for all wave file names within the table df
     sys.stdout.write('\rElapsed time: %.ds; Sites Completed: %.d; Remaining Sites: %s' %((et-st),(j+1),(len(DFMids)-(j+1))))
     sys.stdout.flush()
 
-dfdep = pd.DataFrame(columns = ['DFMid', 'ClosureDepth'])
+dfdep = pd.DataFrame(columns = ['DFMid', 'DepthClosure_meters'])
 dfdep['DFMid'] = DFMids
 dfdep['DepthClosure_meters'] = pd.to_numeric(meandep)
 
