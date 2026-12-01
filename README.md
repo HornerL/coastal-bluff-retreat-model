@@ -26,6 +26,4 @@ Wave and water level data used in this model were sourced from the [USGS Coastal
 
 Other model boundary conditions are available in the model results [USGS Data Release](https://cmgds.marine.usgs.gov/data-releases/datarelease/10.5066-P13GUZTZ/). 
 
-## Status
 
-This repository and README are under active development. Additional documentation, data-release links, and model information will be added as they become available.
