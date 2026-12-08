@@ -68,7 +68,7 @@ TWL_range = []
 TWL_skew = []
 Tidal_range = []
 NTR_95th = [] 
-mask_indices = []
+#mask_indices = []
 st = time.time()
 wave_idx_used = []
 
@@ -171,7 +171,7 @@ for i in range(len(DFMids)):
         interval_idx = np.searchsorted(starts, wave_t, side='right') - 1
         inside = ((interval_idx >= 0) & (wave_t <= ends[interval_idx]))
         matching_indices = np.where(inside)[0]
-        mask_indices.append(matching_indices)
+        #mask_indices.append(matching_indices)
          
         hs_masked = hs[matching_indices]
         tm_masked = tm[matching_indices]
