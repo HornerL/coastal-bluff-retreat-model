@@ -35,10 +35,13 @@ df_mvar2 = df_mvar2.sort_values(by='OutputID')
 df2 = df2.sort_values(by='OutputID')
 
 ## insure column header consistency
-df_mvar['BluffToe_UTMY'] = df2['BluffToe_UTMY'] 
-df_mvar['BluffToe_UTMX'] = df2['BluffToe_UTMX'] 
-df_mvar['BluffToe_Elev'] = df2['BluffToe_Elev'] 
-
+df_mvar = (
+    df_mvar.drop(columns=['BluffToe_UTMY','BluffToe_UTMX','BluffToe_Elev'],
+                 errors='ignore')
+    .merge(
+        df2[['OutputID','BluffToe_UTMY','BluffToe_UTMX','BluffToe_Elev']],
+        on='OutputID',
+        how='left'))
 
 ## load the saved WL and Tide data for SLR000
 # filnames for time series working dicts
