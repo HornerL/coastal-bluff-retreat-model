@@ -162,8 +162,8 @@ con = (d*g)/8
 
 df = df_mvar
 df['OutputID'] = df['OutputID'].astype(int)
-df = df.drop_duplicates(subset=['OutputID'], keep='first')
-df.reset_index(drop=True, inplace=True)
+#df = df.drop_duplicates(subset=['OutputID'], keep='first')
+#df.reset_index(drop=True, inplace=True)
 
 df_w1 = pd.DataFrame() #dataframe with all vars
 df_w2 = pd.DataFrame() #df with just rates and some vars
