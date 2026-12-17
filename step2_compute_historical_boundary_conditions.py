@@ -31,6 +31,11 @@ with open(WORKING_DICTS + tide_time_file, 'rb') as f:
     
 # load transects dataframe
 df = pd.read_csv(TRANSECT_DATA)
+
+# make sure dataframe is properly organized for model run
+df = df.sort_values(by="OutputID")
+df = df.drop_duplicates(subset=["OutputID"])
+df.to_csv(TRANSECT_DATA)
     
 # get list of unique wave stations from the transects
 DFMids = df['DFMid'].unique()
