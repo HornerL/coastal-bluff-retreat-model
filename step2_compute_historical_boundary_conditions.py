@@ -263,7 +263,7 @@ for j in range(len(DFMids)): #for all wave file names within the table df
     wave_idx_used.append(idx)
     # safety check
     if dist[idx] > 0.01:   # adjust tolerance (~0.01° ≈ 1 km)
-        print(f"Warning: large distance match for {dfmid}: {dist[idx]}")
+        print(f"Warning: large distance match for {DFMid}: {dist[idx]}")
     hs = waves['Hs'][:,idx].values # get the wave heights at that index
     tm = waves['Tm'][:,idx].values #/ np.timedelta64(1, 's')  # get the wave periods at that index  
     valid = (tm > 0) & (hs > 0) & np.isfinite(tm) & np.isfinite(hs) # mask for only valid hs and tm values
